@@ -89,14 +89,6 @@ window.PORTFOLIO = {
       repo: "https://github.com/lucifer1708/evm-explorer",
     },
     {
-      name: "Euclid core CosmWasm contracts",
-      slug: "cw-euclid-core-contracts",
-      stars: 12,
-      desc: "Contributor to Euclid Protocol's open-source core smart contracts for its cross-chain unified liquidity layer, written in Rust for CosmWasm.",
-      tech: ["Rust", "CosmWasm", "Cosmos"],
-      repo: "https://github.com/EuclidProtocol/cw-euclid-core-contracts",
-    },
-    {
       name: "Concordium Local Chain GUI",
       slug: "concordium-local-chain-gui",
       year: 2023,
