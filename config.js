@@ -139,7 +139,7 @@ window.PORTFOLIO = {
     {
       date: "May 2024 — now", role: "Backend Engineer", org: "Euclid Protocol", url: "https://euclidprotocol.io/",
       note: [
-        "Go backend for a cross-chain swap app: 100K+ concurrent requests, 300K+ txs/day",
+        "Go + Node.js/TypeScript backend for a cross-chain swap app: 100K+ concurrent requests, 300K+ txs/day",
         "Cross-chain tx tracking engine (EVM, Cosmos, Tron) driven by on-chain events over NATS",
         "Gasless meta-transactions, tiered referral revenue-share, vault APIs, CL-AMM quoting",
         "Kubernetes + Argo CD GitOps, OpenTelemetry → Grafana/OpenObserve; 360+ merged PRs",
@@ -147,11 +147,19 @@ window.PORTFOLIO = {
       ],
     },
     {
+      date: "Jul 2023 — Jan 2024", role: "Contract Backend Engineer", org: "Eumlet",
+      note: [
+        "Node.js/TypeScript APIs for crypto and fiat payment flows on PostgreSQL",
+        "Third-party payment provider integrations; signing keys managed with AWS KMS",
+        "Set up CI/CD pipelines for the backend services",
+      ],
+    },
+    {
       date: "Apr 2023 — May 2024", role: "Backend Engineer", org: "Athena Consulting", url: "https://www.athenaconsulting.io/",
       note: [
-        "Secure REST API for a web3 crypto-sharing platform, 50K+ API calls daily",
+        "Node.js/TypeScript REST API for a web3 crypto-sharing platform, 50K+ API calls daily",
         "Auth0 + KYC for 1000+ users; CI/CD cut release cycles by 40%",
-        "AWS hosting tuned: page load 7s → 0.5s, page views +200%",
+        "AWS setup tuned: page load 2s → 0.3s",
         "Top contributor to the Concordium Local Chain GUI (Rust/Tauri)",
       ],
     },
