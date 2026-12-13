@@ -62,7 +62,7 @@ window.PORTFOLIO = {
       name: "Tracelume",
       slug: "tracelume",
       year: 2026,
-      desc: "Self-hosted observability with built-in security detection. A single Rust server ingests OpenTelemetry logs, metrics and traces into ClickHouse, runs streaming detection rules (brute force, password spraying, SQLi, scanning) at ingest, and alerts Slack or webhooks. A Claude-powered agent triages serious findings, groups them into incidents and answers questions about the data. Ships with Python, TypeScript and Go SDKs, OIDC SSO with multi-org isolation, and a Tauri desktop app.",
+      desc: "Self-hosted observability with built-in security detection. A single Rust server ingests OpenTelemetry logs, metrics and traces into ClickHouse, runs streaming detection rules (brute force, password spraying, SQLi, scanning) at ingest, and alerts Slack or webhooks. A Claude-powered security agent triages serious findings, groups them into incidents and answers questions about the data; an SRE agent (in progress) investigates outages, error spikes and latency across logs, metrics and traces to find the root cause. Ships with Python, TypeScript and Go SDKs, OIDC SSO with multi-org isolation, and a Tauri desktop app.",
       tech: ["Rust", "ClickHouse", "OpenTelemetry", "TypeScript", "Claude API", "Tauri"],
       repo: "https://github.com/lucifer1708/tracelume",
     },
